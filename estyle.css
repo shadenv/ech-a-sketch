@@ -1,11 +1,12 @@
-body{
+.parent{
 display: flex;
   justify-content: center;
   align-items: center;
+  padding-top: 16px
 }
 #gridContainer{
 
-display: flex;
+display:flex;
 flex-wrap: wrap;
 width: 512px;
 height: 512px;
@@ -14,8 +15,8 @@ border-color: black;
 border-width: thin;
 }
 .gridBox {
-  width: 16px;
-  height: 16px;
+  box-sizing: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.05);
   box-sizing: border-box;
   background-color: white;
 }
