@@ -16,7 +16,7 @@ border-width: thin;
 }
 .gridBox {
   box-sizing: border-box;
-  border: 1px solid rgba(0, 0, 0, 0.05);
+  border: 1px solid black;
   box-sizing: border-box;
   background-color: white;
 }
